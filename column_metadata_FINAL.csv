@@ -1,0 +1,52 @@
+column_name,category,suspected_meaning,use_as_feature,notes
+company_name,identifier,Company identifier,False,Requires financial interpretation
+industry,identifier,Company identifier,False,Requires financial interpretation
+isin,identifier,Company identifier,False,Requires financial interpretation
+symbol,identifier,Company identifier,False,Requires financial interpretation
+CMIE Expr,date,Reporting date,False,Requires financial interpretation
+CMIE Expr.1,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.2,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.3,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.4,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.5,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.6,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.7,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.8,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.9,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.10,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.11,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.12,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.13,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.14,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.15,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.16,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.17,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.18,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.19,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.20,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.21,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.22,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.23,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.24,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.25,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.26,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.27,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.28,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.29,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.30,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.31,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.32,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.33,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.34,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.35,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.36,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.37,date,Reporting date,False,Requires financial interpretation
+CMIE Expr.38,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.39,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.40,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.41,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.42,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.43,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.44,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.45,numeric_financial,Numeric financial variable,False,Requires financial interpretation
+CMIE Expr.46,numeric_financial,Numeric financial variable,False,Requires financial interpretation

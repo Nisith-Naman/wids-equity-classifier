@@ -1,0 +1,52 @@
+column_name,category,suspected_meaning,use_as_feature,notes
+company_name,identifier,Company identifier,False,Requires financial interpretation
+industry,identifier,Company identifier,False,Requires financial interpretation
+isin,identifier,Company identifier,False,Requires financial interpretation
+symbol,identifier,Company identifier,False,Requires financial interpretation
+CMIE Expr,date,Reporting date,False,Requires financial interpretation
+CMIE Expr.1,numeric_financial,stock_metric_12,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.2,numeric_financial,stock_metric_13,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.3,numeric_financial,flow_metric_10,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.4,numeric_financial,stock_metric_14,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.5,numeric_financial,stock_metric_17,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.6,numeric_financial,stock_metric_24,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.7,numeric_financial,stock_metric_28,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.8,numeric_financial,flow_metric_6,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.9,numeric_financial,flow_metric_5,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.10,numeric_financial,flow_metric_4,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.11,numeric_financial,flow_metric_3,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.12,numeric_financial,flow_metric_2,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.13,numeric_financial,stock_metric_20,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.14,numeric_financial,flow_metric_1,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.15,numeric_financial,flow_metric_11,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.16,numeric_financial,stock_metric_5,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.17,numeric_financial,stock_metric_15,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.18,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.19,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.20,numeric_financial,stock_metric_6,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.21,numeric_financial,stock_metric_3,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.22,numeric_financial,stock_metric_25,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.23,numeric_financial,stock_metric_26,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.24,numeric_financial,stock_metric_11,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.25,numeric_financial,stock_metric_22,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.26,numeric_financial,stock_metric_10,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.27,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.28,numeric_financial,stock_metric_2,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.29,numeric_financial,stock_metric_4,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.30,numeric_financial,stock_metric_21,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.31,numeric_financial,stock_metric_23,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.32,numeric_financial,stock_metric_9,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.33,numeric_financial,flow_metric_9,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.34,numeric_financial,Numeric financial variable,False,"Requires financial interpretation | High missingness, review derivability"
+CMIE Expr.35,numeric_financial,ratio_metric_1,False,"Requires financial interpretation | High missingness, review derivability | Auto-renamed"
+CMIE Expr.36,numeric_financial,stock_metric_18,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.37,date,Reporting date,False,Requires financial interpretation
+CMIE Expr.38,numeric_financial,stock_metric_19,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.39,numeric_financial,stock_metric_1,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.40,numeric_financial,stock_metric_8,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.41,numeric_financial,flow_metric_8,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.42,numeric_financial,stock_metric_27,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.43,numeric_financial,stock_metric_16,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.44,numeric_financial,stock_metric_7,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.45,numeric_financial,flow_metric_7,False,Requires financial interpretation | Auto-renamed
+CMIE Expr.46,numeric_financial,ratio_metric_2,False,Requires financial interpretation | Auto-renamed
